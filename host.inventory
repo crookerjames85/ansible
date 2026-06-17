@@ -1,0 +1,9 @@
+[ubuntu]
+192.168.0.156
+
+[fedora]
+192.168.0.180
+
+[linux:children]
+ubuntu
+fedora
